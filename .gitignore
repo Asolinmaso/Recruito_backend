@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+venv/
+ENV/
+chroma_db/
+*.sqlite3
+*.db
